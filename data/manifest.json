@@ -1,0 +1,30 @@
+{
+  "core": {
+    "text_to_speech": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/core/text_to_speech.py"
+    },
+    "speech_recognition": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/core/speech_recognition.py"
+    },
+    "command_processor": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/core/command_processor.py"
+    },
+    "self_updater": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/core/self_updater.py"
+    }
+  },
+  "modules": {
+    "security_audit": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/modules/security_audit.py"
+    },
+    "task_manager": {
+      "version": "1.0",
+      "url": "https://raw.githubusercontent.com/<your-username>/<your-repo>/main/core/task_manager.py"
+    }
+  }
+}
